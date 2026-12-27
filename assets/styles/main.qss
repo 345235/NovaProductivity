@@ -1,0 +1,14 @@
+/* Nova Productivity - initial dark theme */
+QMainWindow {
+    background-color: #17191f;
+    color: #e8eaf0;
+}
+
+QLabel {
+    color: #e8eaf0;
+}
+
+QWidget {
+    font-family: "Segoe UI", "Arial", sans-serif;
+    font-size: 14px;
+}

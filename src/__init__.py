@@ -1,1 +1,0 @@
-"""Nova Productivity application package."""

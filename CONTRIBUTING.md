@@ -1,28 +1,25 @@
-# Contributing and learning workflow
+# Contributing to Nova Productivity
 
-Nova Productivity is also a learning project. Work in small steps and understand each change before moving on.
+Nova is developed in small, understandable milestones.
 
-## Development workflow
+## Development setup
 
-1. Read the issue or milestone objective.
-2. Identify the files that need to change.
-3. Learn the Python or Qt concepts involved.
-4. Implement a small piece.
-5. Run the application and relevant tests.
-6. Review the change before committing.
+1. Install Node.js 22 LTS.
+2. Run `npm install` in the project root.
+3. Run `npm run dev` to start the web development server and Electron desktop window.
 
-## Code style
+## Code guidelines
 
-- Follow PEP 8.
-- Use descriptive names and type hints where they improve clarity.
-- Keep UI code separate from database operations and application logic.
-- Use parameterized SQL queries.
-- Add tests for new behavior.
+- Use TypeScript for application code.
+- Prefer clear names and small, focused components.
+- Keep React components in `src/`.
+- Keep Electron main-process code in `electron/`.
+- Explain non-obvious decisions with concise comments.
+- Test changes in the development application before committing.
 
-## Commit messages
+## Workflow
 
-Prefer short, descriptive messages such as:
-
-- `Add initial main window`
-- `Create task model`
-- `Add task persistence tests`
+- Make focused changes.
+- Use descriptive Git commit messages.
+- Avoid adding dependencies unless they solve a clear problem.
+- Keep the web and desktop experiences working as the project grows.

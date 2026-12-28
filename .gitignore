@@ -1,29 +1,11 @@
-# Python
-__pycache__/
-*.py[cod]
-*$py.class
-.Python
-.venv/
-venv/
-env/
-ENV/
-build/
+node_modules/
 dist/
-*.egg-info/
-
-# Test and coverage
-.pytest_cache/
-.coverage
-htmlcov/
-
-# Editors and operating systems
-.vscode/
-.idea/
-.DS_Store
-Thumbs.db
-
-# Local application data
+dist-electron/
+release/
+.env
 *.db
 *.sqlite
 *.sqlite3
-.env
+.DS_Store
+Thumbs.db
+.vscode/

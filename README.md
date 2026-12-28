@@ -1,95 +1,64 @@
 # Nova Productivity
 
-A cross-platform desktop productivity application built with Python, PySide6 and SQLite.
+A cross-platform productivity application built with React, TypeScript and Electron.
 
-## Project status
-
-**Stage:** Project foundation  
-**Current milestone:** Create a clean, runnable application skeleton.
-
-Features will be developed gradually. The first goal is to establish a working desktop window and a maintainable project structure before adding task management, notes, calendar and focus tools.
+Nova is being developed as a learning project. The goal is to build a polished application gradually while learning modern web and desktop development.
 
 ## Technology
 
-- Python 3.10+
-- PySide6 for the desktop interface
-- SQLite for local data storage
-- pytest for automated tests
-- PyInstaller for packaging
+- **TypeScript** — application logic with static types
+- **React** — user interface
+- **Vite** — development server and frontend build tool
+- **Electron** — Windows, macOS and Linux desktop application
+- **SQLite** — planned local data storage
+
+## Requirements
+
+- Node.js 22 LTS (or a compatible current LTS release)
+- npm
 
 ## Getting started
 
-### 1. Create and activate a virtual environment
+1. Clone the repository.
+2. Open the project folder in VS Code.
+3. Install dependencies:
 
-**Windows (PowerShell):**
-```powershell
-python -m venv .venv
-.\.venv\Scripts\Activate.ps1
-```
+   ```bash
+   npm install
+   ```
 
-**Linux / macOS:**
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-```
+4. Start the development application:
 
-### 2. Install dependencies
+   ```bash
+   npm run dev
+   ```
 
-```bash
-python -m pip install --upgrade pip
-pip install -r requirements.txt
-```
+This starts the Vite development server and opens Nova in an Electron desktop window.
 
-### 3. Run the application
+## Useful commands
 
-From the repository root:
-
-```bash
-python main.py
-```
-
-### 4. Run tests
-
-```bash
-pytest
-```
+| Command | Purpose |
+| --- | --- |
+| `npm run dev` | Start the web development server and Electron |
+| `npm run web` | Start only the web version in your browser |
+| `npm run build` | Type-check and build the web application |
 
 ## Project structure
 
 ```text
 NovaProductivity/
-├── main.py                 # Application entry point
-├── requirements.txt        # Python dependencies
-├── src/
-│   ├── app.py              # Main window and application setup
-│   ├── database/           # Database access
-│   ├── models/             # Data models
-│   ├── services/           # Application logic
-│   ├── views/              # Main screens
-│   ├── widgets/            # Reusable UI components
-│   └── utils/              # Shared utilities
-├── assets/
-│   ├── icons/
-│   └── styles/
-└── tests/                  # Automated tests
+├── electron/             # Electron main process and preload
+├── src/                  # React application
+│   ├── App.tsx
+│   ├── main.tsx
+│   ├── styles.css
+│   └── vite-env.d.ts
+├── index.html
+├── package.json
+├── tsconfig.json
+└── vite.config.ts
 ```
 
-## Development principles
+## Development approach
 
-- Keep the interface, data access and business logic separate.
-- Use parameterized SQL statements.
-- Keep functions small and names descriptive.
-- Add tests as features are introduced.
-- Prefer simple solutions and introduce more advanced architecture only when it is useful.
-
-## Planned features
-
-1. Dashboard
-2. Task manager
-3. Notes with Markdown support
-4. Calendar
-5. Focus timer
-6. Productivity statistics
-7. Settings and themes
-
-See [CONTRIBUTING.md](CONTRIBUTING.md) for the beginner-friendly development workflow.
+We build one small milestone at a time. The first milestones focus on JavaScript and TypeScript fundamentals, React components, and the initial Nova interface. Data persistence and additional productivity features will be introduced when the foundations are ready.

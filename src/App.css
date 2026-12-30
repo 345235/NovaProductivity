@@ -1,0 +1,21 @@
+
+:root {
+  font-family: "JetBrains Mono", monospace;
+  color: #e5e5e5;
+  background: #151515;
+  text-decoration: solid;
+  
+
+  --background: #151515;
+  --surface: #202020;
+  --border: #303030;
+  --text: #ff9823;
+  --muted: #929292;
+  --accent: #815200;
+}
+
+.main-title {
+color: var(--text);
+border-bottom: 4px solid var(--accent);
+padding-bottom: 30px;
+}
